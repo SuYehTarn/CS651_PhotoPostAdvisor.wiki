@@ -14,7 +14,7 @@ This Facebook application would analyze the user photo category, compare with th
 
 ## Mockup Screen
 
-1. Login page as FB app front page.
+1. Login page as FB app front page. ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/wiki/3.png)
 2. Presenting page.
    * A tab page for listing scores for each photo. ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/wiki/1.png)
    * A tab page for the analysis of all categories. ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/wiki/2.png)
