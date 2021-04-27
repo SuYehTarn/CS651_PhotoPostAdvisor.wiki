@@ -1,7 +1,7 @@
-## Screenshot of remote Github/Bitbucket repository at some stage of the project
+### Screenshot of remote Github/Bitbucket repository at some stage of the project
 
 
-## Screen shot showing history of commits
+### Screen shot showing history of commits
 
 
-## Description of each Java/JSP file created
+### Description of each Java/JSP file created
