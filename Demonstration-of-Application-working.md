@@ -1,6 +1,6 @@
-### SCREENSHOT showing results for each user
+### Screenshot showing results for each user
 
-### SCREENSHOT after adding a new image to FB account
+### Screenshot after adding a new image to FB account
 
 ### Screenshots of the data stored in Google Datastore
 
