@@ -42,3 +42,10 @@ Sample.java:The class generate the photo instances.
 
 Word2VecGCD.java:The class fetching stored vector information from the Google Could Datastore.
 
+Choose_Labels.jsp: page for choosing the labels
+
+Fblogin.jsp: javascript code containing the facebook logic logic
+
+Categories.jsp: page to display categories and photos tab
+
+
