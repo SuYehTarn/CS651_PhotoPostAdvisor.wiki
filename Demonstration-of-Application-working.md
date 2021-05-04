@@ -26,8 +26,7 @@
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user%201%20labels%20choosing%200.PNG)
 
 ### Category tab showing the amount of likes and comments obtained for each category:
-
-![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user%201%20results%20photos%20tab0.PNG)
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user%201%20results%200.PNG)
 
 ### Photos in Categories tab:
 
