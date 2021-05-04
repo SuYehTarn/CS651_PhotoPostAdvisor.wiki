@@ -2,8 +2,18 @@ We are using the Cloud Vision API and the Datastore API.
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/wiki/GAE_issues/dash_board.png)
 
 
-### Part 2: Data stored, retrieved using GAE datastore and queries done from the app
 
+## Vector Entities
 
+We store word vectors as entities in the datastore. The kind is ```Vector```, the key is the word literal, it has a property of vector which is a comma-separated string.
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/wiki/GAE_issues/storingVectors.png)
 
-### screen shots of your GAE dashboard and tools
+## Photo Entities
+
+We temporary store the photo information as entities in the datastore. The kind is the FB page ID, the key is the FB photo ID, it has three properties.
+
+* Likes: the like counts.
+* url: the public image URL of the photo.
+* comments: a string array of the comments.
+
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/wiki/GAE_issues/temporaryStoringPhotos.png)
