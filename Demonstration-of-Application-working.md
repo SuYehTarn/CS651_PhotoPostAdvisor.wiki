@@ -48,4 +48,6 @@ Photos Tab:
 
 ### Screenshots of the data stored in Google Datastore
 
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/data%20stored%20in%20Google%20data%20store.PNG)
+
 ### Screenshots showing the application using ADDITIONAL FACEBOOK SERVICE
