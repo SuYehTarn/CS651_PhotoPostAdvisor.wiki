@@ -80,18 +80,22 @@
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/results.PNG)
 
 ### Photos tab in results:
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/Results-Photos%20Tab.PNG)
+
+### Redirecting to Facebook photo when clicked on link:
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/redirection%20to%20facebook%20photo%20through%20the%20link.PNG)
 
-### Redirecting to facebook photo when clicked on link:
-![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/redirection%20to%20facebook%20photo%20through%20the%20link.PNG)
+### After adding NEW photos to Facebook account, new categories obtained are:
 
-### After adding new photos to facebook account, new categories obtained are:
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/chosen%20categories1.PNG)
 
 ### New Results Obtained:
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/results1.PNG)
 
-### Redirecting to facebook photo through link:
+Photos Tab:
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/Results-Photos%20Tab1.PNG)
+
+### Redirecting to Facebook photo through link:
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/redirection%20to%20facebook%20photo%20through%20the%20link1.PNG)
 
 
@@ -102,3 +106,5 @@
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/data%20stored%20in%20Google%20data%20store.PNG)
 
 ### Screenshots showing the application using ADDITIONAL FACEBOOK SERVICE
+
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/FacebookAdditionalService.JPG)
