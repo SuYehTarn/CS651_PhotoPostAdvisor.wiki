@@ -51,9 +51,6 @@
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user1%20results.PNG)
 
-### Photos in Categories:
-https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/Analysis_Categories_photos2.JPG
-
 ### Photos Tab:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user%201%20results%20photos%20tab.PNG)
