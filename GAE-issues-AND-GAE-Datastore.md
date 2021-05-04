@@ -1,3 +1,8 @@
+### Part 1:
+We did not face any special issues with the GAE Datastore.
+
+
+### Part 2:
 We are using the Cloud Vision API and the Datastore API.
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/wiki/GAE_issues/dash_board.png)
 
