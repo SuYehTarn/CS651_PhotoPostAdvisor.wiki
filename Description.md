@@ -44,7 +44,7 @@ Word2VecGCD.java:The class fetching stored vector information from the Google Co
 
 Choose_Labels.jsp: page for choosing the labels
 
-Fblogin.jsp: javascript code containing the facebook logic logic
+Fblogin.jsp: javascript code containing the facebook logic
 
 Categories.jsp: page to display categories and photos tab
 
