@@ -1,37 +1,39 @@
 ### Screenshots showing results for each user
 **User1**: Application Screenshots
-Home Page of the Application:
+### Home Page of the Application:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/Entry%20page.PNG)
 
-Facebook Login Page:
+### Facebook Login Page:
+
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/Login%20page%20ng.PNG)
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/LoginPage.JPG)
 
-Select Page:
+### Select Page:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/SelectPage.JPG)
 
-Asking Additional Permissions:
+### Asking Additional Permissions:
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/AdditionalPermissions.JPG)
 
-Successfully linked to page:
+### Successfully linked to page:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/LinkedtoPage.JPG)
 
-Now ,we have to select the categories from the list which are  generated based on the photos we have in our page:
+### Now ,we have to select the categories from the list which are  generated based on the photos we have in our page:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user%201%20labels%20choosing%200.PNG)
 
-Category tab showing the amount of likes and comments obtained for each category:
+### Category tab showing the amount of likes and comments obtained for each category:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user%201%20results%20photos%20tab0.PNG)
 
-Photos in Categories tab:
+### Photos in Categories tab:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user%201%20results%20photos%20tab0.PNG)
 
-Link redirecting to the Facebook photo:
+### Link redirecting to the Facebook photo:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user%201%20redirect%20to%20fb%20photo%200.PNG)
 
@@ -39,22 +41,63 @@ Link redirecting to the Facebook photo:
 
 ### Screenshot after adding a new image to FB account
 
-User1:
-After adding new photos to the Facebook account we could see change in categories. Here are the screenshots for the User1
+### User1:
 
-New categories List:
+### After adding new photos to the Facebook account we could see change in categories. Here are the screenshots for the User1
+
+### New categories List:
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user1%20labels%20choosing.PNG)
 
-Results:
+### Results:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user1%20results.PNG)
 
-Photos in Categories:
+### Photos in Categories:
 https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/Analysis_Categories_photos2.JPG
 
-Photos Tab:
+### Photos Tab:
 
 ![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsofApp/user%201%20results%20photos%20tab.PNG)
+
+************************************** ### USER 2 *****************************************************************
+
+### Home page:
+
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/Entry%20page.PNG)
+
+### Login Page:
+
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/Login%20Page%20mk.PNG)
+
+### Continue with your account:
+
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/Login%20Page.PNG)
+
+### Choosing Labels:
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/choosing%20labels.PNG)
+
+### Chosen categories:
+
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/chosen%20categories.PNG)
+
+### Results:
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/results.PNG)
+
+### Photos tab in results:
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/redirection%20to%20facebook%20photo%20through%20the%20link.PNG)
+
+### Redirecting to facebook photo when clicked on link:
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/redirection%20to%20facebook%20photo%20through%20the%20link.PNG)
+
+### After adding new photos to facebook account, new categories obtained are:
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/chosen%20categories1.PNG)
+
+### New Results Obtained:
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/results1.PNG)
+
+### Redirecting to facebook photo through link:
+![](https://github.com/SuYehTarn/CS651_PhotoPostAdvisor/blob/main/ScreenshotsOfAppUSer2/redirection%20to%20facebook%20photo%20through%20the%20link1.PNG)
+
 
 
 
