@@ -1,6 +1,15 @@
 ## Photo Post Advisor
 
-This Facebook application would analyze the user photo category, compare with the relative information such as likes count and comments count, and generate a report about the category analysis and the corresponding scores to the user so that the user can decide on which photo to upload next time.  
+This Facebook application would analyze the photos selected from a particular page of the user using Google Computer Vision,it also gathers information such as likes count and comments count for each photo and generate a report to user
+in form of two tabs 1)Categories and 2) Photos
+
+Categories Tab:
+It contains all the photos which fall insidethis category and cumulative score of all photos.
+
+Photos tab:
+It contains the score of each photo which is obtained based on number of likes and comment.
+
+With the help of this analysis, user can decide on which photo to upload next time   
 
 ## Application Workflow
 
