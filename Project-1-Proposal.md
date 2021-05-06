@@ -4,7 +4,7 @@ This Facebook application would analyze the photos selected from a particular pa
 in form of two tabs 1)Categories and 2) Photos
 
 Categories Tab:
-It contains all the photos which fall insidethis category and cumulative score of all photos.
+It contains all the photos which fall into this category and cumulative score of all photos.
 
 Photos tab:
 It contains the score of each photo which is obtained based on number of likes and comment.
